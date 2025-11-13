@@ -69,7 +69,79 @@
   .shad-primary-btn {
     @apply !bg-green-500 !text-white ;
   }
-  
+  .shad-alert-dialog {
+    @apply !space-y-5 !bg-dark-400 !border-dark-500 !outline-none ;
+  }
+    .shad-input {
+    @apply bg-dark-400 placeholder:text-dark-600 border-dark-500 h-11 focus-visible:ring-0 focus-visible:ring-offset-0 ;
+  }
+  .shad-otp-slot {
+    @apply text-[25px] font-bold justify-center flex border border-dark-500 rounded-lg size-16 gap-4 ;
+  }
+
+  .shad-otp {
+    @apply w-full flex justify-between ;
+  }
+   .admin-header {
+    @apply sticky top-3 z-20 mx-3 flex items-center justify-between rounded-2xl bg-dark-200 px-[5%] py-5 shadow-lg xl:px-12;
+  }
+  .admin-main {
+    @apply flex flex-col items-center space-y-6 px-[5%] pb-12 xl:space-y-12 xl:px-12;
+  }
+  .status-badge {
+    @apply flex w-fit items-center gap-2 rounded-full px-4 py-2;
+   }
+
+  .admin-stat {
+    @apply flex w-full flex-col justify-between gap-5 sm:flex-row xl:gap-10;
+  }
+   
+  .stat-card {
+    @apply flex flex-1 flex-col gap-6 rounded-2xl bg-cover p-6 shadow-lg;
+  }
+
+  .shad-danger-btn {
+    @apply !bg-red-700 !text-white ;
+  }
+    .text-36-bold {
+    @apply text-[36px] leading-[40px] font-bold;
+  }
+
+  .text-24-bold {
+    @apply text-[24px] leading-[28px] font-bold;
+  }
+
+  .text-32-bold {
+    @apply text-[32px] leading-[36px] font-bold;
+  }
+
+  .text-18-bold {
+    @apply text-[18px] leading-[24px] font-bold;
+  }
+
+  .text-16-semibold {
+    @apply text-[16px] leading-[20px] font-semibold;
+  }
+
+  .text-16-regular {
+    @apply text-[16px] leading-[20px] font-normal;
+  }
+
+  .text-14-medium {
+    @apply text-[14px] leading-[18px] font-medium;
+  }
+
+  .text-14-regular {
+    @apply text-[14px] leading-[18px] font-normal;
+  }
+
+  .text-12-regular {
+    @apply text-[12px] leading-[16px] font-normal;
+  }
+
+  .text-12-semibold {
+    @apply text-[12px] leading-[16px] font-semibold;
+  }
 @layer base {
   * {
     @apply border-border;

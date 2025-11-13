@@ -3,8 +3,7 @@ import { ID, Query } from "node-appwrite";
 import { BUCKET_ID, DATABASE_ID, databases, ENDPOINT, PATIENT_COLLECTION_ID, PROJECT_ID, storage, users } from "../appwrite.config";
 import { parseStringify } from "../utils";
 import { InputFile } from "node-appwrite/file";
-import { fi } from "date-fns/locale/fi";
-import { Database } from "lucide-react";
+
 
 export const createUser=async (user :CreateUserParams)=>{
 try {
@@ -28,6 +27,19 @@ export const getUser=async (userId:string)=>{
         return parseStringify(user);
     } catch (error:any) {
         console.error("Error fetching user:", error);
+    }
+}
+
+export const getPatient=async(userId:string)=>{
+    try{
+      const patients = await databases.listDocuments(
+      DATABASE_ID!,
+      PATIENT_COLLECTION_ID!,
+      [Query.equal('userId',userId)]
+    );
+    return parseStringify(patients.documents[0]);
+    }catch(error){
+        console.error(error);
     }
 }
 
