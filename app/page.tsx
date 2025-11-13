@@ -3,7 +3,7 @@
 import Image from "next/image";
 
 import logo from "../public/assets/icons/logo-full.svg";
-import onboardingImg from "../public/assets/images/onboarding-img.png";
+
 import PatientForm from "@/components/forms/PatientForm";
 import Link from "next/link";
 import PassKeyModal from "@/components/PassKeyModal";
@@ -43,9 +43,11 @@ export default function Home({ searchParams }: {
       {/* Right Section */}
       <section className="h-full w-1/2 relative">
         <Image
-          src={onboardingImg}
-          alt="Onboarding"
-          fill
+  src="/assets/images/onboarding-img.png"
+  alt="Onboarding"
+  width={500}
+  height={500}
+   fill
           className="object-cover"
         />
       </section>
