@@ -12,9 +12,9 @@ const page =async ({params , searchParams}:{searchParams: {
   },params:{
     userId:string,
 }}) => {
-    //@ts-ignore
+   
     const userId=  params.userId;
-     //@ts-ignore
+   
      const appointmentId=  searchParams.appointmentId;
     console.log("this is id:",appointmentId)
 console.log("this is id:",userId);

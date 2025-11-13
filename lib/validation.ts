@@ -1,4 +1,4 @@
-import { zodResolver } from "@hookform/resolvers/zod";
+
 import { z } from "zod";
 const fullNameRegex = /^[A-Za-zÀ-ÖØ-öø-ÿ]+(?:[ '-][A-Za-zÀ-ÖØ-öø-ÿ]+)+$/;
 

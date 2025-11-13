@@ -10,14 +10,13 @@ import {  FormFieldType } from "./PatientForm"
 import { PatientFormValidation } from "@/lib/validation"
 import { zodResolver } from "@hookform/resolvers/zod"
 import { RadioGroup, RadioGroupItem } from "../ui/radio-group"
-import { GenderOptions,Doctors, IdentificationTypes,PatientFormDefaultValues } from "@/constants"
+import { GenderOptions,Doctors, IdentificationTypes } from "@/constants"
 import { Label } from "../ui/label"
 import { SelectItem } from "../ui/select"
 import Image from "next/image"
 import FileUploader from "../FileUploader"
-import z, { set } from "zod"
-import { da } from "zod/locales"
-import { register } from "module"
+import z from "zod"
+
 import  { useRouter } from "next/navigation"
 import { registerPatient } from "@/lib/actions/patient.actions"
 
@@ -74,7 +73,7 @@ const RegisterForm = ({ user }: { user: User }) => {
       identificationDocument: formData,
        
     };
-    // @ts-ignore
+    // @ts-expect-error
     const patient=await registerPatient(patientData);
     if(patient){
      router.push(`/patients/${user.$id}/new-appointment`);

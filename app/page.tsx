@@ -1,14 +1,14 @@
 'use client'
 
 import Image from "next/image";
-import { Button } from "@/components/ui/button";
+
 import logo from "../public/assets/icons/logo-full.svg";
 import onboardingImg from "../public/assets/images/onboarding-img.png";
 import PatientForm from "@/components/forms/PatientForm";
 import Link from "next/link";
 import PassKeyModal from "@/components/PassKeyModal";
 import React from "react";
-import { Column } from "@tanstack/react-table";
+
 
 export default function Home({ searchParams }: {
   searchParams: Promise<{ admin?: string }>;

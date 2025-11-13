@@ -1,4 +1,4 @@
-import { on } from 'events';
+"use client"
 import React, {useCallback} from 'react'
 import Image from 'next/image';
 import {useDropzone} from 'react-dropzone'
@@ -11,7 +11,7 @@ function FileUploader({ files, onChange }: FileUploaderProps) {
   const onDrop = useCallback((acceptedFiles: File[]) => {
     onChange(acceptedFiles);
   }, [])
-  const {getRootProps, getInputProps, isDragActive} = useDropzone({onDrop})
+  const {getRootProps, getInputProps} = useDropzone({onDrop})
 
   return (
     <div {...getRootProps()} className='border border-dashed border-dark-500 bg-dark-400 flex flex-col items-center justify-center p-4 cursor-pointer min-h-[150px] rounded-md'>

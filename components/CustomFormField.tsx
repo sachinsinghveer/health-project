@@ -1,3 +1,4 @@
+/* eslint-disable no-unused-vars */
 "use client";
 import React from "react";
 import { Control } from "react-hook-form";
@@ -22,7 +23,7 @@ import { Checkbox } from "@/components/ui/checkbox"
 
 import "react-datepicker/dist/react-datepicker.css";
 import { Select, SelectValue , SelectTrigger,SelectContent } from "./ui/select";
-import { Fira_Code } from "next/font/google";
+
 
 
 
@@ -48,7 +49,7 @@ export const RenderField = ({
   field: any;
   props: CustomProps;
 }) => {
-  const { fieldType, iconSrc, iconAlt, placeholder, showTimeSelect, dateFormat,renderSkelton } = props;
+  const {  placeholder,renderSkelton } = props;
   switch (props.fieldType) {
     case FormFieldType.INPUT:
      return (
